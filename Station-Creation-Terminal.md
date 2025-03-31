@@ -15,4 +15,4 @@ If all of the values are entered correctly without error, press the "Save Statio
 ## Adding an Antenna to a Station
 You can add antennas to each generated station by first selecting the station from the drop down box directly below the "Save Station" button. For this drop-down menu to work, you must first have created a station. When a station is selected, the values in the boxes above will change to reflect which station has been selected. 
 
-The antenna number field, which is directly below the station selection drop down menu expects a positive integer greater than 0. 
+The antenna number field, which is directly below the station selection drop down menu expects a positive integer greater than 0. Antennas do not need to be added in order. If an antenna does not have a measured pattern, do not add it to the station until a pattern is measured. The pattern must be a CSV and conform to the expected format. See the minimal working example for expected format of calibration file. 
