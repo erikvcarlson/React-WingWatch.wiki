@@ -12,6 +12,8 @@ To create a new station, you must complete the following steps:
 
 If all of the values are entered correctly without error, press the "Save Station" Button to create the station. If the station is created successfully, the station will populate onto the map. If the station is close to another station, a green circle might be shown on the screen. Clicking the green circle or zooming in on will show the stations close to each other. 
 
+Once a pattern is uploaded, click the submit pattern to generate the antenna for the selected station. 
+
 ## Adding an Antenna to a Station
 You can add antennas to each generated station by first selecting the station from the drop down box directly below the "Save Station" button. For this drop-down menu to work, you must first have created a station. When a station is selected, the values in the boxes above will change to reflect which station has been selected. 
 
