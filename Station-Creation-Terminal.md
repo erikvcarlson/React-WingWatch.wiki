@@ -11,3 +11,8 @@ To create a new station, you must complete the following steps:
 3. Insert a longitude in degrees in the third box. The expected value is the location in degrees as a float (i.e -71.12345 as opposed to -71d07m24.42s). The latitude must be between -180 < l < 180
 
 If all of the values are entered correctly without error, press the "Save Station" Button to create the station. If the station is created successfully, the station will populate onto the map. If the station is close to another station, a green circle might be shown on the screen. Clicking the green circle or zooming in on will show the stations close to each other. 
+
+## Adding an Antenna to a Station
+You can add antennas to each generated station by first selecting the station from the drop down box directly below the "Save Station" button. For this drop-down menu to work, you must first have created a station. When a station is selected, the values in the boxes above will change to reflect which station has been selected. 
+
+The antenna number field, which is directly below the station selection drop down menu expects a positive integer greater than 0. 
