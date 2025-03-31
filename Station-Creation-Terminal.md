@@ -1,0 +1,9 @@
+# Station Creation Terminal
+
+The station creation terminal is where you will generate and modify your stations. The station creation terminal is located on the left-hand side of the home page. 
+
+## Creating a New Station
+To create a new station, you must complete the following steps:
+1. Insert a name of the station in the upper-most box.
+2. Insert a latitude in degrees in the second box. The expected value is the location in degrees as a float (i.e 41.12345 as opposed to 41d07m24.42s). The latitude must be between -90 < l < 90.
+3. Insert a longitude in degrees in the third box. The expected value is the location in degrees as a float (i.e -71.12345 as opposed to -71d07m24.42s). The latitude must be between -180 < l < 180
